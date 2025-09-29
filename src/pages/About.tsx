@@ -2,8 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Utensils, Clock, Shield } from "lucide-react";
-import chickenWings from "@/assets/chicken-wings.jpg";
-import veggieBurger from "@/assets/veggie-burger.jpg";
+import chickenWings from "@/assets/n1.jpg";
+import veggieBurger from "@/assets/n2.jpg";
 
 const About = () => {
   const features = [
@@ -87,9 +87,7 @@ const About = () => {
       <div className="py-16 bg-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold mb-4">The Ultimate Takeaway Experience</h2>
-          <Button className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 mb-8">
-            Order Now
-          </Button>
+         
           
           <div className="bg-white rounded-full py-4 px-8 inline-flex items-center shadow-lg">
             <span className="text-lg font-semibold mr-4">Collect from Delivery by Dixy Chicken</span>

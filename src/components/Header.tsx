@@ -7,7 +7,7 @@ import { useCart } from "@/lib/cart-context";
 import { useFranchise } from "@/lib/franchise-context";
 import FranchiseSelector from "@/components/FranchiseSelector";
 import CartDrawer from "@/components/CartDrawer";
-import dixLogo from "@/assets/logo.png";
+import dixLogo from "@/assets/logo.jpg";
 
 const Header = () => {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
