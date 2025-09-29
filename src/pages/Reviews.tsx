@@ -241,11 +241,8 @@ const Reviews = () => {
         </div>
       </div>
 
-      {/* Powered by */}
-      <div className="text-center py-4 border-t">
-        <div className="text-gray-500 text-sm mb-2">Powered by</div>
-        <div className="text-red-600 font-bold text-lg">FOODHUB</div>
-      </div>
+      
+      
     </div>
   );
 };

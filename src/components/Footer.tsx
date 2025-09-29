@@ -102,11 +102,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom */}
-        <div className="mt-8 pt-4 border-t text-left">
-  <div className="text-gray-500 text-sm mb-2">Powered by</div>
-  <div className="text-red-600 font-bold text-lg">FOODHUB</div>
-</div>
+ 
 
       </div>
     </footer>
