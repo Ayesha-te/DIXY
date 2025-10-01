@@ -42,22 +42,22 @@ const Reviews = () => {
   const totalReviews = ratingBreakdown.reduce((sum, item) => sum + item.count, 0);
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-dixy-cream">
       <Header />
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-3xl font-bold text-gray-900 mb-2">
+            <h1 className="text-3xl font-bold text-dixy-dark mb-2">
               Review of the Dixy Chicken - Westmorland Rd in Newcastle Upon Tyne
             </h1>
-            <Button variant="ghost" size="sm" className="text-blue-600">
+            <Button variant="ghost" size="sm" className="text-dixy-purple hover:text-dixy-dark">
               <MessageSquare className="h-4 w-4 mr-1" />
               Info
             </Button>
           </div>
-          <Button className="bg-red-600 hover:bg-red-700 text-white">
+          <Button className="bg-dixy-red hover:bg-red-700 text-white">
             ORDER NOW
           </Button>
         </div>
@@ -67,15 +67,15 @@ const Reviews = () => {
           <div className="lg:col-span-2">
             <div className="bg-white rounded-lg p-6">
               <div className="flex items-center mb-6">
-                <MessageSquare className="h-5 w-5 mr-2" />
-                <h2 className="text-xl font-semibold">Reviews</h2>
+                <MessageSquare className="h-5 w-5 mr-2 text-dixy-purple" />
+                <h2 className="text-xl font-semibold text-dixy-dark">Reviews</h2>
               </div>
 
               <div className="space-y-6">
                 {reviews.map((review, index) => (
-                  <div key={index} className="border-b pb-4 last:border-b-0">
+                  <div key={index} className="border-b border-dixy-purple/20 pb-4 last:border-b-0">
                     <div className="flex items-start justify-between mb-2">
-                      <h3 className="font-semibold text-gray-900">{review.name}</h3>
+                      <h3 className="font-semibold text-dixy-dark">{review.name}</h3>
                     </div>
                     
                     <div className="flex items-center mb-2">
@@ -84,7 +84,7 @@ const Reviews = () => {
                           key={i}
                           className={`h-4 w-4 ${
                             i < review.rating
-                              ? "text-yellow-400 fill-current"
+                              ? "text-dixy-gold fill-current"
                               : "text-gray-300"
                           }`}
                         />
@@ -92,10 +92,10 @@ const Reviews = () => {
                     </div>
                     
                     {review.comment && (
-                      <p className="text-gray-600 mb-2">{review.comment}</p>
+                      <p className="text-dixy-dark/70 mb-2">{review.comment}</p>
                     )}
                     
-                    <div className="text-red-600 text-sm font-semibold">
+                    <div className="text-dixy-red text-sm font-semibold">
                       {review.platform}
                     </div>
                   </div>
@@ -105,7 +105,7 @@ const Reviews = () => {
 
             {/* Customer Service Links */}
             <div className="bg-white rounded-lg p-6 mt-8">
-              <h3 className="text-lg font-semibold text-red-600 mb-4">
+              <h3 className="text-lg font-semibold text-dixy-red mb-4">
                 Customer Service
               </h3>
               <nav className="space-y-2">
@@ -124,7 +124,7 @@ const Reviews = () => {
                   <a
                     key={link}
                     href="#"
-                    className="block text-gray-600 hover:text-red-600 text-sm"
+                    className="block text-dixy-dark/70 hover:text-dixy-red text-sm"
                   >
                     {link}
                   </a>
@@ -137,29 +137,29 @@ const Reviews = () => {
           <div className="lg:col-span-2">
             <div className="bg-white rounded-lg p-6">
               <div className="text-center mb-6">
-                <div className="text-6xl font-bold text-gray-900 mb-2">3.5</div>
-                <div className="text-sm text-gray-500 mb-1">({totalReviews} Reviews)</div>
-                <div className="text-blue-600 font-semibold">Highly Recommended</div>
+                <div className="text-6xl font-bold text-dixy-dark mb-2">3.5</div>
+                <div className="text-sm text-dixy-dark/60 mb-1">({totalReviews} Reviews)</div>
+                <div className="text-dixy-purple font-semibold">Highly Recommended</div>
               </div>
 
               <div className="mb-6">
-                <h3 className="font-semibold mb-4">Sort by</h3>
+                <h3 className="font-semibold mb-4 text-dixy-dark">Sort by</h3>
                 <div className="space-y-2">
                   <label className="flex items-center">
-                    <input type="radio" name="filter" className="mr-2" defaultChecked />
-                    <span className="text-sm">All</span>
+                    <input type="radio" name="filter" className="mr-2 accent-dixy-purple" defaultChecked />
+                    <span className="text-sm text-dixy-dark">All</span>
                   </label>
                   {ratingBreakdown.map((item) => (
                     <label key={item.stars} className="flex items-center justify-between">
                       <div className="flex items-center">
-                        <input type="radio" name="filter" className="mr-2" />
+                        <input type="radio" name="filter" className="mr-2 accent-dixy-purple" />
                         <div className="flex items-center">
                           {[...Array(item.stars)].map((_, i) => (
-                            <Star key={i} className="h-3 w-3 text-yellow-400 fill-current" />
+                            <Star key={i} className="h-3 w-3 text-dixy-gold fill-current" />
                           ))}
                         </div>
                       </div>
-                      <span className="text-sm text-gray-500">({item.count})</span>
+                      <span className="text-sm text-dixy-dark/60">({item.count})</span>
                     </label>
                   ))}
                 </div>
@@ -172,7 +172,7 @@ const Reviews = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
           {/* App Download */}
           <div className="bg-white rounded-lg p-6">
-            <h3 className="font-semibold mb-4">
+            <h3 className="font-semibold mb-4 text-dixy-dark">
               Download our App to<br />
               Get Exclusive Discounts!
             </h3>
@@ -198,17 +198,17 @@ const Reviews = () => {
               </select>
             </div>
             
-            <div className="bg-yellow-400 rounded-lg p-4">
+            <div className="bg-dixy-gold rounded-lg p-4">
               <div className="text-center">
-                <div className="text-sm font-medium">Food Hygiene Rating</div>
-                <div className="text-xs">Last Inspection: 04 Jun 2025</div>
+                <div className="text-sm font-medium text-dixy-dark">Food Hygiene Rating</div>
+                <div className="text-xs text-dixy-dark/80">Last Inspection: 04 Jun 2025</div>
                 <div className="flex justify-center space-x-1 mt-2">
                   {[1, 2, 3, 4, 5].map((num) => (
                     <div
                       key={num}
                       className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold ${
                         num === 5
-                          ? "bg-green-600 text-white"
+                          ? "bg-dixy-purple text-white"
                           : "bg-gray-300 text-gray-600"
                       }`}
                     >
@@ -216,24 +216,24 @@ const Reviews = () => {
                     </div>
                   ))}
                 </div>
-                <div className="text-xs mt-1">VERY GOOD</div>
+                <div className="text-xs mt-1 text-dixy-dark font-semibold">VERY GOOD</div>
               </div>
             </div>
           </div>
 
           {/* Payment Methods */}
           <div className="bg-white rounded-lg p-6">
-            <h3 className="text-sm font-medium text-gray-900 mb-4">
+            <h3 className="text-sm font-medium text-dixy-dark mb-4">
               Verified by
             </h3>
             <div className="flex space-x-2">
-              <div className="bg-blue-600 text-white px-2 py-1 text-xs rounded">
+              <div className="bg-dixy-purple text-white px-2 py-1 text-xs rounded">
                 VISA
               </div>
-              <div className="bg-red-600 text-white px-2 py-1 text-xs rounded">
+              <div className="bg-dixy-red text-white px-2 py-1 text-xs rounded">
                 MASTERCARD
               </div>
-              <div className="bg-blue-800 text-white px-2 py-1 text-xs rounded">
+              <div className="bg-dixy-purple text-white px-2 py-1 text-xs rounded">
                 VISA
               </div>
             </div>

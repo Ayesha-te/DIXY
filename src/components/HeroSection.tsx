@@ -15,24 +15,24 @@ const HeroSection = () => {
       <div className="relative z-10 flex justify-center px-4 sm:px-6 lg:px-8 py-8">
         <div className="bg-white rounded-xl p-6 max-w-2xl w-full shadow-lg mt-20">
           {/* Title */}
-          <h1 className="text-2xl font-bold text-gray-900 mb-2">
+          <h1 className="text-2xl font-bold text-dixy-dark mb-2">
             Dixy Chicken - Westmorland Rd
           </h1>
 
           {/* Address */}
-          <div className="flex items-center text-gray-600 mb-3">
-            <MapPin className="h-4 w-4 mr-1" />
+          <div className="flex items-center text-dixy-dark/70 mb-3">
+            <MapPin className="h-4 w-4 mr-1 text-dixy-purple" />
             <span className="text-sm">20 Westmorland Rd, Newcastle Upon Tyne</span>
           </div>
 
           {/* Rating + Info */}
           <div className="flex items-center mb-6">
             <div className="flex items-center">
-              <Star className="h-4 w-4 text-yellow-400 fill-current" />
-              <span className="text-lg font-semibold ml-1">3.5</span>
-              <span className="text-gray-500 text-sm ml-1">(300+)</span>
+              <Star className="h-4 w-4 text-dixy-gold fill-current" />
+              <span className="text-lg font-semibold ml-1 text-dixy-dark">3.5</span>
+              <span className="text-dixy-dark/60 text-sm ml-1">(300+)</span>
             </div>
-            <Button variant="ghost" size="sm" className="ml-auto text-blue-600">
+            <Button variant="ghost" size="sm" className="ml-auto text-dixy-purple hover:text-dixy-dark">
               Info
             </Button>
           </div>

@@ -36,7 +36,11 @@ const Header = () => {
           {/* Logo */}
           <div className="flex items-center">
             <Link to="/" className="flex items-center">
-              <img src={dixLogo} alt="Dixy Chicken" className="h-12 w-12" />
+              <img 
+                src={dixLogo} 
+                alt="Dixy Chicken" 
+                className="h-14 w-auto object-contain max-w-[120px]" 
+              />
             </Link>
           </div>
 
@@ -57,8 +61,8 @@ const Header = () => {
                   to={item.href}
                   className={`flex items-center space-x-1 text-sm font-medium transition-colors whitespace-nowrap px-3 py-2 rounded-md ${
                     isActive
-                      ? "text-red-600 bg-red-50"
-                      : "text-gray-700 hover:text-red-600 hover:bg-gray-50"
+                      ? "text-dixy-red bg-dixy-red/10"
+                      : "text-dixy-dark hover:text-dixy-red hover:bg-dixy-purple/10"
                   }`}
                 >
                   {Icon && <Icon className="h-4 w-4" />}
@@ -122,14 +126,14 @@ const Header = () => {
         
         {/* Selected Franchise Info Bar */}
         {selectedFranchise && (
-          <div className="border-t bg-green-50 py-2 px-4">
+          <div className="border-t bg-dixy-purple/10 py-2 px-4">
             <div className="flex items-center justify-between text-sm">
-              <div className="flex items-center gap-4 text-green-800">
+              <div className="flex items-center gap-4 text-dixy-dark">
                 <span className="font-medium">Delivering from: {selectedFranchise.name}</span>
                 <span>Est. {selectedFranchise.estimatedDeliveryTime}</span>
                 <span>Min. order £{selectedFranchise.minimumOrder.toFixed(2)}</span>
               </div>
-              <div className="text-green-600">
+              <div className="text-dixy-purple font-medium">
                 Delivery: £{selectedFranchise.deliveryFee.toFixed(2)}
               </div>
             </div>
@@ -151,8 +155,8 @@ const Header = () => {
                     onClick={() => setIsMobileMenuOpen(false)}
                     className={`flex items-center space-x-2 px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                       isActive
-                        ? "text-red-600 bg-red-50"
-                        : "text-gray-700 hover:text-red-600 hover:bg-gray-50"
+                        ? "text-dixy-red bg-dixy-red/10"
+                        : "text-dixy-dark hover:text-dixy-red hover:bg-dixy-purple/10"
                     }`}
                   >
                     {Icon && <Icon className="h-4 w-4" />}
@@ -166,8 +170,8 @@ const Header = () => {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className={`flex items-center space-x-2 px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                   location.pathname === "/admin"
-                    ? "text-red-600 bg-red-50"
-                    : "text-gray-700 hover:text-red-600 hover:bg-gray-50"
+                    ? "text-dixy-red bg-dixy-red/10"
+                    : "text-dixy-dark hover:text-dixy-red hover:bg-dixy-purple/10"
                 }`}
               >
                 <Settings className="h-4 w-4" />
@@ -186,7 +190,7 @@ const Header = () => {
               <input
                 type="text"
                 placeholder="Search menu items..."
-                className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-dixy-purple focus:border-transparent"
               />
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400" />
             </div>

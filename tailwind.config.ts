@@ -60,10 +60,10 @@ export default {
         // Dixy Chicken Brand Colors
         dixy: {
           red: "hsl(var(--dixy-red))",
+          purple: "hsl(var(--dixy-purple))",
           dark: "hsl(var(--dixy-dark))",
           gold: "hsl(var(--dixy-gold))",
           cream: "hsl(var(--dixy-cream))",
-          gray: "hsl(var(--dixy-gray))",
         },
       },
       borderRadius: {

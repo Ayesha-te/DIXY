@@ -17,7 +17,7 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 14 100% 57%;
+    --primary: 250 60% 45%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 210 40% 96.1%;
@@ -36,16 +36,16 @@ All colors MUST be HSL.
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
 
-    /* Dixy Chicken Brand Colors */
-    --dixy-red: 14 100% 57%;
-    --dixy-dark: 220 13% 18%;
-    --dixy-gold: 45 93% 58%;
-    --dixy-cream: 48 100% 96%;
-    --dixy-gray: 220 9% 46%;
+    /* Dixy Chicken Brand Colors - Updated to match logo */
+    --dixy-red: 0 85% 55%;        /* Bright red from logo */
+    --dixy-purple: 250 60% 45%;   /* Purple/blue from logo background */
+    --dixy-gold: 45 100% 65%;     /* Bright yellow/gold from logo */
+    --dixy-cream: 48 100% 96%;    /* Keep cream for backgrounds */
+    --dixy-dark: 250 60% 25%;     /* Darker purple for text */
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--dixy-dark)) 0%, hsl(220 13% 10%) 100%);
-    --gradient-red: linear-gradient(135deg, hsl(var(--dixy-red)) 0%, hsl(14 100% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(var(--dixy-purple)) 0%, hsl(var(--dixy-dark)) 100%);
+    --gradient-red: linear-gradient(135deg, hsl(var(--dixy-red)) 0%, hsl(0 85% 45%) 100%);
     
     /* Shadows */
     --shadow-card: 0 4px 6px -1px hsl(0 0% 0% / 0.1);
